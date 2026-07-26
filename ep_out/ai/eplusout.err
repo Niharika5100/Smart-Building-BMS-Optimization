@@ -1,0 +1,366 @@
+Program Version,EnergyPlus, Version 26.1.0-6f2e40d102, YMD=2026.07.26 23:26,
+   ************* Beginning Zone Sizing Calculations
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getVariableValue; received handle: -1
+   **   ~~~   ** The getVariableValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort
+   ** Severe  ** Data Exchange API: Index error in getMeterValue; received handle: -1
+   **   ~~~   ** The getMeterValue function will return 0 for now to allow the plugin to finish, then EnergyPlus will abort

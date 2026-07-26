@@ -1,0 +1,16 @@
+ ReadVarsESO
+ processing:./RefBldgSmallOfficeNew2004_Chicago.rvi
+ input file:.\ep_out\baseline\eplusout.eso
+ output file:.\ep_out\baseline\eplusout.csv
+ getting all vars from:.\ep_out\baseline\eplusout.eso
+  number variables requested for output=          75
+ ReadVars Run Time=00hr 00min  0.14sec
+ ReadVarsESO program completed successfully.
+ ReadVarsESO
+ processing:./RefBldgSmallOfficeNew2004_Chicago.mvi
+ input file:.\ep_out\baseline\eplusout.mtr
+ output file:.\ep_out\baseline\eplusmtr.csv
+ getting all vars from:.\ep_out\baseline\eplusout.mtr
+  number variables requested for output=          36
+ ReadVars Run Time=00hr 00min  0.08sec
+ ReadVarsESO program completed successfully.
